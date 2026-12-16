@@ -24,7 +24,10 @@ cmake_files = cmake/CMakeAutoGen.cmake cmake/CMakeAutoGenScript.cmake \
 	cmake/FindOpus.cmake cmake/SndFileConfig.cmake.in \
 	cmake/CheckCPUArch.cmake cmake/CheckCPUArch.c.in \
 	cmake/Findmp3lame.cmake cmake/Findmpg123.cmake \
-	cmake/FindFLAC.cmake cmake/SetupABIVersions.cmake
+	cmake/FindFLAC.cmake cmake/SetupABIVersions.cmake \
+	cmake/SelectExternalCodecs.cmake \
+	tests/cmake-codec-profile/CMakeLists.txt \
+	tests/cmake-codec-profile/case/CMakeLists.txt
 
 pkgconfig_DATA = sndfile.pc
 

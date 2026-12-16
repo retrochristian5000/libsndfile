@@ -99,9 +99,7 @@ endif ()
 
 include(SndFileChecks)
 
-if (ENABLE_EXTERNAL_LIBS AND NOT (Vorbis_FOUND OR FLAC_FOUND OR OPUS_FOUND))
-	set (ENABLE_EXTERNAL_LIBS OFF)
-endif()
+include (SelectExternalCodecs)
 if(ENABLE_MPEG AND (NOT HAVE_MPEG_LIBS))
 	set (ENABLE_MPEG OFF)
 endif()
